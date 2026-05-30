@@ -1,0 +1,28 @@
+# Unity-specific files
+/Library/
+/Logs/
+/obj/
+/Temp/
+/UserSettings/
+*.csproj
+*.sln
+*.userprefs
+.DS_Store
+
+# Build
+/Build/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Visual Studio
+.vs/
+*.code-workspace
+
+# IDEs
+.idea/
+*.swp
+*.swo
+*~
+.vscode/settings.json
